@@ -131,6 +131,10 @@ nav ul li a {
     }
 }
 
+#weather-history {
+    scroll-margin-top: 11rem;
+}
+
 .che h2 {
     font-size: 65px;
     color: aliceblue;
